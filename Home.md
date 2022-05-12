@@ -1,1 +1,1 @@
-![Diagrama de ARquitectura](https://github.com/RogelioBeristain/stateClientsApi/blob/master/DiagramaArquietectura.png)
+![Diagrama de ARquitectura](https://github.com/RogelioBeristain/stateClientsApi/blob/master/DiagramaAqitectura.png)
