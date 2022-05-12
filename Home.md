@@ -1,0 +1,1 @@
+![Diagrama de ARquitectura](https://github.com/RogelioBeristain/stateClientsApi/blob/master/Diagrama.png)
